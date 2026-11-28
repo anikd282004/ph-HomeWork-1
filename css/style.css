@@ -1,0 +1,488 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.headerImg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 600px;
+  max-width: 1320px;
+  margin: 0 auto;
+  border-radius: 16px;
+  position: relative;
+}
+
+.headerImg img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.headerImg h3,
+.headerImg h2 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 632px;
+  text-align: center;
+  font-family: "Merriweather", serif;
+  color: white;
+  z-index: 2;
+}
+
+.headerImg h3 {
+  top: 34%;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.headerImg h2 {
+  top: 44%;
+  font-size: 62px;
+  font-weight: 900;
+  line-height: 1.25;
+}
+/* Header part End */
+
+/* Banner part Start  */
+#banner {
+  max-width: 1320px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.bannerPart h1 {
+  font-size: 88px;
+  font-weight: bold;
+  color: #ff0000;
+  margin-top: 120px;
+}
+
+.bannerPart h4 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ff0000;
+  margin-top: 48px;
+}
+
+.bannerPart h3 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #070211;
+  margin-top: 16px;
+}
+
+.bannerPart img {
+  display: block;
+  max-width: 802px;
+  width: 100%;
+  margin: 48px auto 0;
+}
+/* Banner part End  */
+/* item part Start  */
+
+.itemPart {
+  position: relative;
+  margin: 0 auto;
+  height: 600px;
+  max-width: 1320px;
+}
+
+.bgImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.img {
+  position: absolute;
+  top: 50%;
+  right: 138px;
+  transform: translateY(-50%);
+  width: 320px;
+  height: 464px;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.itemText {
+  position: absolute;
+  top: 50%;
+  left: 126px;
+  transform: translateY(-50%);
+  right: 500px;
+  color: white;
+  z-index: 3;
+}
+
+.itemText h3 {
+  font-size: 64px;
+  color: white;
+  margin: 0;
+}
+
+.itemText p {
+  font-size: 18px;
+  font-weight: normal;
+  color: white;
+  margin-top: 24px;
+}
+
+.itemText h4 {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  margin-top: 48px;
+  margin-bottom: 0;
+  padding-bottom: 89px;
+}
+
+/* item part End  */
+/* join part Start  */
+#join {
+  max-width: 1320px;
+  height: 482px;
+  background-color: rgba(255, 0, 0, 0.1);
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 132px;
+  margin-bottom: 110px;
+}
+.joinBtn {
+  margin-top: 50px;
+}
+.joinPart h3 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #070211;
+  margin-bottom: 10px;
+}
+.joinPart h3 span {
+  font-size: 32px;
+  font-weight: 600;
+  color: #ff0000;
+}
+.joinPart {
+  padding-top: 90px;
+}
+.joinBtn a {
+  padding: 16px 32px;
+  color: white;
+  background-color: #ff0000;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+}
+/* join part End  */
+
+/* Best Offer part Start  */
+#bestOffer {
+  display: flex;
+  flex-wrap: wrap;
+  width: 1320px;
+  height: 465px;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  margin: 0 auto;
+  margin-bottom: 115px;
+}
+.bestOfferPart1 h4 {
+  padding-right: 70px;
+}
+.bestOfferPart1 h4 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ff0000;
+  margin-bottom: 16px;
+}
+.bestOfferPart1 h3 {
+  font-size: 48px;
+  margin-bottom: 22px;
+}
+.bestOfferPart2 img {
+  height: 100%;
+}
+.bestOfferPart2 {
+  margin-right: 118px;
+  margin-left: 70px;
+}
+.bestOfferPart3 h3 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #ff0000;
+  margin-bottom: 16px;
+}
+.bestOfferPart3 img {
+  margin-top: 37px;
+}
+/* Best Offer part End  */
+
+/* Sell Part part Start  */
+#sellPart {
+  max-width: 1320px;
+  min-height: 980px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.sellPartText {
+  max-width: 1068px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sellPartText h4 {
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 500;
+  color: #070211;
+}
+
+.sellPartText h2 {
+  margin-bottom: 28px;
+  font-size: 72px;
+  font-weight: 900;
+  color: #070211;
+}
+
+.sellPartText span {
+  color: #ff0000;
+}
+
+.sellPartText p {
+  max-width: 820px;
+  margin: 0 auto 64px;
+  font-size: 20px;
+}
+
+.discountImgPartFlex {
+  position: relative;
+  width: 100%;
+  height: 620px;
+}
+
+.img3 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 229px;
+  border-radius: 16px;
+  z-index: 1;
+}
+.img1 {
+  position: absolute;
+  bottom: 35px;
+  left: 68px;
+  max-width: 520px;
+  width: 100%;
+  height: auto;
+  z-index: 2;
+}
+
+.img2 {
+  position: absolute;
+  top: 70px;
+  right: 80px;
+  width: 206px;
+  height: 206px;
+  z-index: 3;
+}
+/* Sell Part  End  */
+
+/* Best Gift Part part Start  */
+#bestGift {
+  height: 1163px;
+  width: 1320px;
+  border-radius: 16px;
+  margin: 0 auto;
+  justify-content: center;
+  margin-top: 120px;
+}
+.bestGiftPart h4 {
+  font-size: 24px;
+  font-weight: 500;
+  color: #ff0000;
+  margin-bottom: 16px;
+}
+.bestGiftPart h3 {
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 22px;
+}
+.bestGiftImg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 48px;
+}
+/* Best Gift Part part End  */
+/* Subscribe Part part Start  */
+#subscribe {
+  height: 616px;
+  width: 1320px;
+  background-color: rgba(255, 0, 0, 0.1);
+  border-radius: 16px;
+  justify-content: center;
+  margin: 0 auto;
+  margin-top: 120px;
+  margin-bottom: 120px;
+}
+.subscribePart img {
+  display: block;
+  margin: 0 auto;
+  height: auto;
+  padding-top: 80px;
+  padding-bottom: 40px;
+}
+.subscribePartText h3 {
+  font-size: 48px;
+  color: #070211;
+  margin: 0 auto;
+  text-align: center;
+  padding-bottom: 22px;
+}
+.subscribePartText {
+  justify-content: center;
+  text-align: center;
+}
+.subscribeBox {
+  display: flex;
+  max-width: 648px;
+  height: 72px;
+  margin: 0 auto;
+  border-radius: 50px;
+  overflow: hidden;
+  background-color: #ffffff;
+  margin-top: 48px;
+}
+
+.subscribeBox input {
+  flex: 1;
+  border: none;
+  padding: 0 30px;
+  font-size: 18px;
+  color: #070211;
+  background-color: #ffffff;
+}
+
+.subscribeBox button {
+  width: 210px;
+  height: 100%;
+  border: none;
+  background-color: #ff0000;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.subscribeBox button:hover {
+  background-color: #d90000;
+}
+/* Subscribe Part part End  */
+/* Footer Part part Start  */
+.footerpart {
+  max-width: 1320px;
+  min-height: 609px;
+  background-color: #070211;
+  margin: 0 auto;
+  padding: 120px 140px;
+  border-radius: 16px;
+  color: #ffffff;
+}
+
+/* উপরের অংশ */
+.flexPart1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.textPart1 h4 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 40px;
+  color: #ffffff;
+}
+
+.contactPart {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.iconPart1,
+.iconPart2 {
+  display: flex;
+  align-items: center;
+}
+
+.iconPart1 img,
+.iconPart2 img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  margin-right: 16px;
+}
+
+.iconPart1 h4,
+.iconPart2 h4 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 36px;
+  color: #ffffff;
+}
+
+
+.footer-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin: 50px 0;
+}
+
+
+.socialPart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.socialPart img {
+  width: 64px;
+  height: 64px;
+  display: block;
+}
+.footerBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footerBottom h4,
+.unsubscribe-btn {
+  font-size: 24px;
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.unsubscribe-btn:hover {
+  text-decoration: underline;
+}
+
+/* Footer Part part Etart  */
